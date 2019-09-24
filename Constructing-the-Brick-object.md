@@ -6,7 +6,7 @@ AS
 ```csharp
 IConfigurationBuilder builder = new ConfigurationBuilder()
 .SetBasePath(System.IO.Directory.GetCurrentDirectory())
-.AddJsonFile("brick.json", optional: true, reloadOnChange: true); // set the file to copy if newer
+.AddJsonFile("brick.json", optional: true, reloadOnChange: true);
 IConfigurationRoot configuration = builder.Build();
 
 ServiceProvider provider = new ServiceCollection()
