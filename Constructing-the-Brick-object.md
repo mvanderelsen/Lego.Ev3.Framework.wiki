@@ -26,6 +26,7 @@
             .AddBrick(configuration) //adds the brick as singleton instance to servicecollection
             .BuildServiceProvider();
 ```
+## Json Configuration File
 ```
 {
   "Brick": {
