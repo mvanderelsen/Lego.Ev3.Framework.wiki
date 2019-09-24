@@ -10,7 +10,7 @@
             }) //adds the brick as singleton instance to servicecollection
             .BuildServiceProvider();
 ```
-# Dependency injection and IConfiguration
+# Dependency injection and Configuration
 ## Packages
 * Microsoft.Extensions.Configuration.FileExtensions
 * Microsoft.Extensions.Configuration.Json
