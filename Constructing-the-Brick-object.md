@@ -26,7 +26,7 @@
             .AddBrick(configuration) //adds the brick as singleton instance to servicecollection
             .BuildServiceProvider();
 ```
-```json
+```
 {
   "Brick": {
     "Socket": { /* Assigned values are default values and can be omitted if use usb socket*/
