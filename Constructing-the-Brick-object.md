@@ -1,4 +1,4 @@
-# Dependency injection and the BrickOptionsBuilder
+# Dependency Injection and the BrickOptionsBuilder
 ## Packages
 * Microsoft.Extensions.DependencyInjection
 ```csharp
@@ -10,7 +10,7 @@
             }) //adds the brick as singleton instance to servicecollection
             .BuildServiceProvider();
 ```
-# Dependency injection and Configuration
+# Dependency Injection and Configuration
 ## Packages
 * Microsoft.Extensions.Configuration.FileExtensions
 * Microsoft.Extensions.Configuration.Json
@@ -60,7 +60,7 @@
 }
 
 ```
-# Calling the constructor
+# Calling the Constructor
 ```csharp
             BrickOptions options = new BrickOptions();
             options.UseUsbSocket();
