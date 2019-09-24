@@ -12,8 +12,6 @@ AS
 
             ServiceProvider provider = new ServiceCollection()
            .AddBrick(configuration) //adds the brick as singleton instance to servicecollection
-           .AddLogging(opt => opt.AddConsole().SetMinimumLevel(LogLevel.Trace))
-           .AddTransient<Robot>()
            .BuildServiceProvider();
 ```
 
