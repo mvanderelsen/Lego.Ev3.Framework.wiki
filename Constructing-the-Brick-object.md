@@ -29,7 +29,7 @@
 ```json
 {
   "Brick": {
-    "Socket": { // Assigned values are default values and can be omitted if use usb socket
+    "Socket": { /* Assigned values are default values and can be omitted if use usb socket*/
       "Type": "Usb", // Usb, BlueTooth or Network
       "Address": null // Required if BlueTooth set to com port 'COM5', if Network set to ip address '192.168.2.11'
     },
