@@ -50,7 +50,7 @@
       {
         "Id": "largeMotorId", //REQUIRED set to any id for easy device retrieval
         "Type": "LargeMotor", //REQUIRED set to DeviceType: MediumMotor, LargeMotor, ColorSensor, TouchSensor, etc.
-        "Port": "A", //REQUIRED set to OutputPortName or InPutPortName
+        "Port": "A", //REQUIRED set to OutputPortName or InputPortName
         "Mode": "Forward", //OPTIONAL Mode see chosen device for the mode and the default mode. can be ommited to fall back on default device mode
         "Layer": "One" //OPTIONAL only specify if multiple bricks on a daisy chain by default ONe
       },
