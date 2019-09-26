@@ -34,6 +34,10 @@
       "Type": "Usb", // Usb, BlueTooth or Network
       "Address": null // Required if BlueTooth set to com port 'COM5', if Network set to ip address '192.168.2.11'
     },
+    "EventMonitor": { // Assigned values are default values and can be omitted
+      "Enabled": true, // if false settings below are skipped
+      "Interval": 100
+    },
     "PowerUpSelfTest": { // Assigned values are default values and can be omitted
       "Enabled": true, // if false settings below are skipped
       "BeepOnOK": true,
@@ -58,6 +62,7 @@
     ]
   }
 }
+
 
 ```
 # Calling the Constructor
